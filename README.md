@@ -8,13 +8,13 @@
 
 The **Piloterr Celebrity Cruises Scraper API** lets you extract public data from Celebrity Cruises as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Celebrity Cruises Search API** — Search Celebrity Cruises sailings from a listing URL or a search filter.
+- **Celebrity Cruises Search API** — Celebrity Cruises search API: search sailings by listing URL or filter in a chosen market, with ship, nights, departure port, ports of call and average price.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Celebrity Cruises Search API](#celebrity-cruises-search-api) | `/v2/celebritycruises/search` | 200 | Search Celebrity Cruises sailings from a listing URL or a search filter. locale selects the market. Each sailing includes the ship, nights, departure port, ports of call, and the average price per person. |
+| [Celebrity Cruises Search API](#celebrity-cruises-search-api) | `/v2/celebritycruises/search` | 200 | Celebrity Cruises search API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## Celebrity Cruises Search API
 
-Search Celebrity Cruises sailings from a listing URL or a search filter. locale selects the market. Each sailing includes the ship, nights, departure port, ports of call, and the average price per person.
+Celebrity Cruises search API: search sailings by listing URL or filter in a chosen market, with ship, nights, departure port, ports of call and average price.
 
 `GET | POST https://api.piloterr.com/v2/celebritycruises/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
